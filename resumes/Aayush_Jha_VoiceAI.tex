@@ -1,0 +1,179 @@
+%-------------------------------------------------------------
+% Aayush Jha - Voice / Applied AI resume (ATS-friendly: single column, no images, ASCII only)
+% Generated from Aayush_Jha_SDE_2026.tex. Compile: tectonic Aayush_Jha_VoiceAI.tex
+%-------------------------------------------------------------
+\documentclass[a4paper,10pt]{article}
+% Ligatures off so ATS text extraction reads "Artificial", not "Arti<fi-ligature>cial".
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+  \input{glyphtounicode}\pdfgentounicode=1
+  \usepackage{microtype}\DisableLigatures{encoding = *, family = *}
+\else
+  \usepackage{fontspec}
+  \setmainfont[Extension=.otf, UprightFont=*-regular, BoldFont=*-bold, ItalicFont=*-italic, BoldItalicFont=*-bolditalic, SmallCapsFont=lmromancaps10-regular, Ligatures={NoCommon}]{lmroman10}
+\fi
+\usepackage{enumitem}
+\usepackage{ragged2e}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\geometry{left=1.4cm, top=0.6cm, right=1.4cm, bottom=0.6cm}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{4.08003pt}
+\urlstyle{same}
+\raggedright
+% No hyphenation: split words break ATS keyword matching.
+\hyphenpenalty=10000 \exhyphenpenalty=10000 \tolerance=2000 \emergencystretch=3em
+\titleformat{\section}{\vspace{-4pt}\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+\newcommand{\resumeSubheading}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#4}} \\
+        \textit{\footnotesize{#3}} &  \footnotesize{#2}\\
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+\newcommand{\resumeProject}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#3}} \\
+        \footnotesize{\textit{#2}} & \footnotesize{#4}
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm]}
+\newcommand{\resumeItemListStart}{\begin{justify}\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep,labelsep=1.2mm,itemsep=0mm]\small}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\end{justify}\vspace{-2mm}}
+
+\begin{document}
+
+% Header: plain text with visible URLs (ATS reads text, not link targets; icon glyphs dropped).
+\begin{center}
+    {\LARGE \textbf{Aayush Jha}} \\ \vspace{1.2mm}
+    {\small B.Tech Artificial Intelligence, SVNIT Surat (NIT Surat) \textbar{} Graduating 2027 \textbar{} Available Jan - Jun 2027} \\ \vspace{1mm}
+    {\small
+    +91-8115183503 ~\textbar{}~
+    \href{mailto:u23ai032@coed.svnit.ac.in}{u23ai032@coed.svnit.ac.in} ~\textbar{}~
+    \href{https://www.linkedin.com/in/aayush4jha/}{linkedin.com/in/aayush4jha} \\ \vspace{0.8mm}
+    \href{https://github.com/aayush4jha}{github.com/aayush4jha} ~\textbar{}~
+    \href{https://leetcode.com/u/aayush4jha/}{leetcode.com/u/aayush4jha}
+    }
+\end{center}
+\vspace{-2mm}
+
+\section{\textbf{Education}}
+\vspace{1mm}
+\begin{center}
+\renewcommand{\arraystretch}{1}
+\begin{tabularx}{\textwidth}{X X c c}
+    Sardar Vallabhbhai NIT, Surat & B.Tech, Artificial Intelligence & \textbf{9.43 CGPA} & 2023 - 2027 \\
+    Loyola High School, Patna & Class XII (CBSE) & 95.2\% & 2023 \\
+    Loyola High School, Patna & Class X (CBSE) & 98.2\% & 2021 \\
+\end{tabularx}
+\end{center}
+\vspace{-3mm}
+
+\section{\textbf{Technical Skills}}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, C++, TypeScript, JavaScript, SQL} \\
+     \textbf{Machine Learning \& Deep Learning}{: PyTorch, scikit-learn, LightGBM, Hugging Face, CNNs, NLP, Pandas, NumPy} \\
+     \textbf{LLMs \& GenAI}{: Claude and Gemini APIs, prompt caching, LLM-as-judge evaluation, embeddings with pgvector, Whisper, ElevenLabs} \\
+     \textbf{Data \& Big Data}{: PostgreSQL, SQLite, Spark, PySpark, Hadoop, Hive} \\
+     \textbf{Engineering}{: FastAPI, Next.js, WebSockets, Redis (BullMQ), Docker Compose, pytest, GitHub Actions CI, Git, Linux} \\
+     \textbf{Core CS}{: Data Structures \& Algorithms, OOP, DBMS, Operating Systems, Computer Networks} \\
+    }}
+\end{itemize}
+\vspace{-8pt}
+
+\section{\textbf{Experience}}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {Wells Fargo}
+      {May 2026 - July 2026}
+      {Technology Program Intern}
+      {\textbf{Hyderabad, India}}
+      \resumeItemListStart
+        % TODO (blocking): name the real stack in bullet 1, e.g. "using <language>, <framework> and <database>".
+        % TODO: if your work was implementation rather than design, rewrite bullet 3 around what you built.
+        \item {Built the \textbf{MQ Situation Room} for the \textbf{Enterprise Finance Technology} Operations Insights team, a centralized observability platform surfacing real-time health of \textbf{IBM MQ} queue managers, channels, and queues across production environments.}
+        \item {Delivered \textbf{proactive alerting, queue-depth visualization, and anomaly detection} over live MQ channel state, including HA/DR status tracking and utilization metrics, consolidating scattered manual checks into a single triage view and reducing incident response time.}
+        % Wells bullet 3 (dashboard design spec) cut for space; text kept in build_resumes.py (wb3)
+      \resumeItemListEnd
+    \resumeSubheading
+      {Dholakia Ventures}
+      {Feb 2026 - May 2026}
+      {AI Systems \& Development Intern}
+      {\textbf{Surat, India}}
+      \resumeItemListStart
+        \item {Engineered a full-stack VC deal-flow platform in \textbf{Next.js} and \textbf{TypeScript} on \textbf{PostgreSQL}, shipping \textbf{32 REST API endpoints} over a \textbf{23-table} normalized schema (27K+ LOC) with a drag-and-drop Kanban pipeline, real-time collaboration, and full audit logging.}
+        \item {Secured multi-tenant access for \textbf{admin, partner, and analyst} roles using \textbf{84 row-level-security policies} and edge middleware, and implemented \textbf{Google OAuth 2.0} with server-side token refresh for per-user Gmail and Calendar access.}
+        \item {Automated inbound deal ingestion via the \textbf{Gmail API} and \textbf{Gemini}, using a keyword pre-filter to cut LLM calls before structured company extraction, and built a portfolio analytics dashboard with DOCX/PDF/XLSX export, \textbf{reducing investment screening from 1 week to a few hours}.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+\vspace{-9mm}
+
+\section{\textbf{Projects}}
+\resumeSubHeadingListStart
+
+    \resumeProject
+    {\textbf{Veyo AI} $\vert$ \emph{Next.js, WebRTC, FFmpeg, Whisper, ElevenLabs}}
+    {AI-Powered Automated Video Testimonial Generator}
+    {\href{https://github.com/aayush4jha/Veyo---testimonial-to-reel}{GitHub}}
+    {Feb 2026}
+    \resumeItemListStart
+    \item {Developed an autonomous testimonial generation system using \textbf{Next.js}, \textbf{WebRTC}, and \textbf{FFmpeg}, running real-time customer interviews with an \textbf{AI avatar} and \textbf{cutting manual video production effort by 80\%}.}
+    \item {Built a video processing pipeline integrating \textbf{Whisper} (speech-to-text), \textbf{ElevenLabs} (text-to-speech), and LLM-based adaptive questioning, with highlight extraction, silence trimming, face tracking, and auto-captioning to output \textbf{9:16 reels} with zero manual editing.}
+    \resumeItemListEnd
+    \vspace{-2mm}
+
+    \resumeProject
+    {\textbf{AssistAI} $\vert$ \emph{FastAPI, WebSockets, Next.js, SQLite}}
+    {Real-Time AI Assistant for Live Conversations}
+    {\href{https://github.com/aayush4jha}{GitHub}}
+    {Mar 2026 - Apr 2026}
+    \resumeItemListStart
+    \item {Built a low-latency pipeline streaming live speech over \textbf{WebSockets} to a \textbf{FastAPI} backend and returning context-aware answers with \textbf{first token under 1 second}, rendered in a draggable overlay usable over Zoom, Meet, and Teams.}
+    \item {Cut per-session LLM cost through \textbf{heuristic-first intent and domain classification} with an LLM fallback only for ambiguous turns, plus \textbf{prompt caching} on the system prompt; persisted sessions, transcripts, and per-turn latency in \textbf{SQLite}.}
+    \resumeItemListEnd
+    \vspace{-2mm}
+
+    \resumeProject
+    {\textbf{TrueVoice} $\vert$ \emph{PyTorch, CNNs, Hugging Face}}
+    {Real-Time Deepfake Voice Detection Browser Extension}
+    {\href{https://github.com/aayush4jha/Echelon-2026}{GitHub}}
+    {Jan 2026 - Feb 2026}
+    \resumeItemListStart
+    \item {Shipped a browser extension performing live analysis of tab audio (Google Meet, Zoom, YouTube) through an end-to-end pipeline of audio capture, \textbf{16 kHz} resampling, spectrogram feature extraction, and API-based inference, returning a verdict \textbf{within 15 seconds}.}
+    \item {Trained and deployed an ensemble of anti-spoofing models (\textbf{Mel-spectrogram CNN, LFCC-CNN, RawNet}) on \textbf{Hugging Face}, tuning decision thresholds to reach \textbf{95.14\% accuracy} and \textbf{2.82\% EER} on ASVspoof-style benchmarks.}
+    \resumeItemListEnd
+    \vspace{-2mm}
+
+\resumeSubHeadingListEnd
+\vspace{-7mm}
+
+\section{\textbf{Leadership \& Achievements}}
+\vspace{1mm}
+\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep, labelsep=1.2mm, itemsep=0.4mm]
+  \small
+  \item \textbf{Student General Secretary, SVNIT Surat} \hfill \textbf{Jul 2026 - May 2027}
+  \item \textbf{Winner, HackTheTank 3.0:} 1st place among 45 teams and 1000+ participants \hfill \textbf{Feb 2026}
+  \item \textbf{Runner-Up, DotSlash 9.0:} National-level hackathon organized by Ashine, SVNIT \hfill \textbf{Mar 2026}
+  \item \textbf{Finalist, Echelon 2026:} Top 10 teams out of 45 \hfill \textbf{Jan 2026}
+  \item \textbf{Amazon ML Summer School 2025:} Selected nationwide; 8 modules taught by Amazon scientists \hfill \textbf{Aug 2025}
+  % TODO: add your solved count, e.g. "; 500+ problems solved". Never leave a placeholder in the PDF.
+  \item \textbf{LeetCode:} Rating \textbf{1843}, top \textbf{6.1\%} of problem solvers worldwide \hfill \textbf{Ongoing}
+\end{itemize}
+\vspace{-10pt}
+
+\end{document}
